@@ -1,0 +1,31 @@
+# General & macOS
+.DS_Store
+*.log
+
+# iOS build artifacts, Xcode state & local signing
+ios/build/
+ios/DerivedData/
+ios/*.xcodeproj/
+ios/*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+ios/Config/Local.xcconfig
+
+# Android build artifacts & local SDK config
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+android/.idea/
+*.iml
+
+# Copyrighted BIOS firmware & game ROMs (user-supplied, never committed)
+ios/Resources/BIOS/gam4980/*.BIN
+ios/Resources/BIOS/gam4980/*.bin
+ios/Resources/ROMs/*.gam
+ios/Resources/ROMs/*.GAM
+android/app/src/main/assets/BIOS/gam4980/*.BIN
+android/app/src/main/assets/BIOS/gam4980/*.bin
+android/app/src/main/assets/ROMs/*.gam
+android/app/src/main/assets/ROMs/*.GAM
